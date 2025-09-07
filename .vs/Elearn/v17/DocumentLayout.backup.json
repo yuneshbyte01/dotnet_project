@@ -1,0 +1,644 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|c:\\users\\asus\\downloads\\truelearn-main\\truelearn-main\\truelearn-main\\elearn\\userprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\userprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\userprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\userprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\certificate.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\certificate.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\coursedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\coursedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\quiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\quiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\coursedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\coursedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\coursemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\coursemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\quiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\quiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\mycourses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\mycourses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Elearn||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\coursemanagement.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\coursemanagement.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\usermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\usermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\classmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\classmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\exammanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\exammanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\exammanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\exammanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\coursemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\coursemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\classmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\classmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\singup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\singup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\usermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\usermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\admin.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\admin.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\css\\login_singup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\css\\login_singup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\singup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\singup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site2.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site2.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site2.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site2.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site2.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site2.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\elearn\\usermanagement.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C54C82-BE13-494E-ABA2-17ACF56DFF48}|Elearn\\Elearn.csproj|solutionrelative:elearn\\usermanagement.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 169,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 197,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserProfile.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserProfile.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\UserProfile.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserProfile.aspx.cs",
+              "RelativeToolTip": "Elearn\\UserProfile.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T17:46:46.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserProfile.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserProfile.aspx",
+              "RelativeDocumentMoniker": "Elearn\\UserProfile.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserProfile.aspx",
+              "RelativeToolTip": "Elearn\\UserProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T17:46:26.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Certificate.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Certificate.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Certificate.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Certificate.aspx.cs",
+              "RelativeToolTip": "Elearn\\Certificate.aspx.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwHcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T17:01:40.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Certificate.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Certificate.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Certificate.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Certificate.aspx",
+              "RelativeToolTip": "Elearn\\Certificate.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T17:00:48.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Quiz.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Quiz.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Quiz.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Quiz.aspx.cs",
+              "RelativeToolTip": "Elearn\\Quiz.aspx.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:54:55.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Quiz.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Quiz.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Quiz.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Quiz.aspx",
+              "RelativeToolTip": "Elearn\\Quiz.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T15:53:50.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseDetails.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\CourseDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseDetails.aspx.cs",
+              "RelativeToolTip": "Elearn\\CourseDetails.aspx.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:48:18.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseDetails.aspx",
+              "RelativeDocumentMoniker": "Elearn\\CourseDetails.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseDetails.aspx",
+              "RelativeToolTip": "Elearn\\CourseDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T15:47:54.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MyCourses.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\MyCourses.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\MyCourses.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\MyCourses.aspx.cs",
+              "RelativeToolTip": "Elearn\\MyCourses.aspx.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:37:45.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyCourses.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\MyCourses.aspx",
+              "RelativeDocumentMoniker": "Elearn\\MyCourses.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\MyCourses.aspx",
+              "RelativeToolTip": "Elearn\\MyCourses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T15:37:30.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Home.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Home.aspx.cs",
+              "RelativeToolTip": "Elearn\\Home.aspx.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwEsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T14:51:34.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Home.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Home.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Home.aspx",
+              "RelativeToolTip": "Elearn\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T14:49:14.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExamManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ExamManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\ExamManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ExamManagement.aspx.cs",
+              "RelativeToolTip": "Elearn\\ExamManagement.aspx.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAA1wG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T23:29:20.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExamManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ExamManagement.aspx",
+              "RelativeDocumentMoniker": "Elearn\\ExamManagement.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ExamManagement.aspx",
+              "RelativeToolTip": "Elearn\\ExamManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T23:28:13.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClassManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ClassManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\ClassManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ClassManagement.aspx.cs",
+              "RelativeToolTip": "Elearn\\ClassManagement.aspx.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T23:18:10.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseManagement.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\CourseManagement.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx.designer.cs",
+              "RelativeToolTip": "Elearn\\CourseManagement.aspx.designer.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAASwDIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T22:37:09.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CourseManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\CourseManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx.cs",
+              "RelativeToolTip": "Elearn\\CourseManagement.aspx.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAkwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T22:06:13.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Site1.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\Site1.Master.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master.designer.cs",
+              "RelativeToolTip": "Elearn\\Site1.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T22:04:38.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Site1.Master.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master.cs",
+              "RelativeDocumentMoniker": "Elearn\\Site1.Master.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master.cs",
+              "RelativeToolTip": "Elearn\\Site1.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T22:04:35.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Admin.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\Admin.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx.designer.cs",
+              "RelativeToolTip": "Elearn\\Admin.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T20:59:25.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Admin.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx.cs",
+              "RelativeToolTip": "Elearn\\Admin.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T20:52:48.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Admin.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Admin.aspx",
+              "RelativeToolTip": "Elearn\\Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T20:43:37.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx",
+              "RelativeDocumentMoniker": "Elearn\\UserManagement.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx",
+              "RelativeToolTip": "Elearn\\UserManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T20:37:11.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login_Singup.css",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CSS\\Login_Singup.css",
+              "RelativeDocumentMoniker": "Elearn\\CSS\\Login_Singup.css",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CSS\\Login_Singup.css",
+              "RelativeToolTip": "Elearn\\CSS\\Login_Singup.css",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwGsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-29T20:07:36.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Site2.Master.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master.cs",
+              "RelativeDocumentMoniker": "Elearn\\Site2.Master.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master.cs",
+              "RelativeToolTip": "Elearn\\Site2.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T19:36:47.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Singup.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Singup.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Singup.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Singup.aspx.cs",
+              "RelativeToolTip": "Elearn\\Singup.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T18:18:15.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\Login.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx.designer.cs",
+              "RelativeToolTip": "Elearn\\Login.aspx.designer.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswEgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:52:15.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx.cs",
+              "RelativeToolTip": "Elearn\\Login.aspx.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:52:10.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Login.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Login.aspx",
+              "RelativeToolTip": "Elearn\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T17:45:05.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Web.config",
+              "RelativeDocumentMoniker": "Elearn\\Web.config",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Web.config",
+              "RelativeToolTip": "Elearn\\Web.config",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-29T17:31:28.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Singup.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Singup.aspx",
+              "RelativeDocumentMoniker": "Elearn\\Singup.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Singup.aspx",
+              "RelativeToolTip": "Elearn\\Singup.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T14:32:03.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserManagement.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\UserManagement.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx.designer.cs",
+              "RelativeToolTip": "Elearn\\UserManagement.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:25:14.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Elearn\\UserManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\UserManagement.aspx.cs",
+              "RelativeToolTip": "Elearn\\UserManagement.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:22:08.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Site2.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master.designer.cs",
+              "RelativeDocumentMoniker": "Elearn\\Site2.Master.designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master.designer.cs",
+              "RelativeToolTip": "Elearn\\Site2.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:08:03.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Site2.Master",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master",
+              "RelativeDocumentMoniker": "Elearn\\Site2.Master",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site2.Master",
+              "RelativeToolTip": "Elearn\\Site2.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T14:07:23.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master",
+              "RelativeDocumentMoniker": "Elearn\\Site1.Master",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Site1.Master",
+              "RelativeToolTip": "Elearn\\Site1.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T14:06:27.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Elearn",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Elearn.csproj",
+              "RelativeDocumentMoniker": "Elearn\\Elearn.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\Elearn.csproj",
+              "RelativeToolTip": "Elearn\\Elearn.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-29T14:05:03.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CourseManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx",
+              "RelativeDocumentMoniker": "Elearn\\CourseManagement.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\CourseManagement.aspx",
+              "RelativeToolTip": "Elearn\\CourseManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T14:04:19.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClassManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ClassManagement.aspx",
+              "RelativeDocumentMoniker": "Elearn\\ClassManagement.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\TrueLearn-Main\\TrueLearn-Main\\TrueLearn-Main\\Elearn\\ClassManagement.aspx",
+              "RelativeToolTip": "Elearn\\ClassManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T14:04:18.138Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
